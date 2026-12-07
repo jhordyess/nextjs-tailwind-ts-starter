@@ -11,16 +11,12 @@ This is a starter project for building web applications using Next.js, Tailwind 
 - **ESLint**: Linting for maintaining code quality. (v. 9)
 - **Prettier**: Code formatting for consistent style. (v. 3)
 - **Husky**: Git hooks for enforcing pre-push checks. (v. 9)
-- **pnpm**: Package manager for managing dependencies. (v. 10)
+- **pnpm**: Package manager for managing dependencies. (v. 12)
 
 ## Prerequisites
 
 1. Install [Node.js](https://nodejs.org/en/download) (LTS version recommended).
-2. Install [pnpm](https://pnpm.io/installation) globally:
-
-```sh
-npm install -g pnpm@latest-10
-```
+2. Install [pnpm](https://pnpm.io/installation) (Install script recommended).
 
 ## Getting Started
 
@@ -73,7 +69,6 @@ nextjs-tailwind-ts-starter/
 ├── next.config.ts          # Next.js configuration file.
 ├── package.json            # Project configuration and dependencies.
 ├── pnpm-lock.yaml          # pnpm lock file for dependency versions.
-├── postcss.config.mjs      # PostCSS configuration file.
 ├── README.md               # Project documentation.
 ├── tsconfig.json           # TypeScript configuration file.
 ├── .husky/                 # Directory for Git hooks managed by Husky.
@@ -82,7 +77,7 @@ nextjs-tailwind-ts-starter/
 │   ├── settings.json       # VSCode settings for the project.
 ├── public/                 # Public assets directory.
 │   ├── icon.svg            # Sample icon.
-├── src/app/                # Main application directory.
+├── app/                # Main application directory.
 │   ├── globals.css         # Global CSS styles.
 │   ├── layout.tsx          # Main layout component.
 │   ├── page.tsx            # Main page component.
